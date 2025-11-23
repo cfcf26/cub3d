@@ -31,4 +31,14 @@ Bonus list:
 - Animated sprite.
 - Rotate the point of view with the mouse.
 
-You will be able to create better games later do not waste too much time! You are allowed to use other functions or add symbols on the map to complete the bonus part as long as their use is justified during your evaluation. You are also allowed to modify the expected scene file format to fit your needs. Be smart!# cub3d
+You will be able to create better games later do not waste too much time! You are allowed to use other functions or add symbols on the map to complete the bonus part as long as their use is justified during your evaluation. You are also allowed to modify the expected scene file format to fit your needs. Be smart!
+
+## Upcoming Features
+
+### New Player Guide
+- Tutorial system for first-time players
+- Interactive controls guide
+- Basic movement and interaction hints
+- Progressive difficulty introduction
+
+Stay tuned for updates!
